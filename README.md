@@ -1,62 +1,44 @@
-<div align="center">
+## 👋 About Me
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:071426,50:075985,100:06b6d4&height=220&section=header&text=WORLDATLAS&fontSize=65&fontColor=ffffff&animation=fadeIn&desc=Developer%20%7C%20Founder%20%7C%20Explorer&descAlignY=75" alt="WorldAtlas developer banner"/>
+I'm Davlatbek, a developer from Uzbekistan.
 
-# Hi, I'm Davlatbek 👋
+- 🔭 Currently building [WorldAtlas](https://worldatlas.uz).
+- 🌐 Interested in full-stack web development and interactive 3D applications.
+- 💻 Working with TypeScript, Next.js, React and Three.js.
+- 🚀 Exploring new ways to combine technology, geography and education.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Building+WorldAtlas;Exploring+the+world+through+code;Next.js+%7C+React+%7C+Three.js" alt="Developer introduction"/>
+## 💻 Tech Stack
 
-[![WorldAtlas](https://img.shields.io/badge/Explore-WorldAtlas.uz-0891b2?style=for-the-badge&logo=googleearth&logoColor=white)](https://worldatlas.uz)
-[![GitHub](https://img.shields.io/badge/GitHub-davlatbek--developer-181717?style=for-the-badge&logo=github)](https://github.com/davlatbek-developer)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-181818?style=for-the-badge&logo=supabase)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
 
-</div>
+## 📊 GitHub Stats
 
-## 🌍 About me
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=davlatbek-developer&show_icons=true&include_all_commits=true&count_private=true&hide_rank=false&theme=radical)
 
-- Building **WorldAtlas**, an interactive geography and educational gaming platform.
-- Interested in web development, immersive 3D experiences and geographic visualization.
-- Creating experiences that make exploring our planet more engaging.
+![GitHub Streak](https://streak-stats.demolab.com/?user=davlatbek-developer&theme=radical)
 
-## 🚀 Featured project — WorldAtlas
+![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=davlatbek-developer&layout=compact&theme=radical)
 
-[**worldatlas.uz**](https://worldatlas.uz)
+## 📈 Contribution Activity
 
-An interactive digital atlas bringing together 3D Earth exploration, country and city encyclopedias, geographic discovery and educational games.
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=davlatbek-developer&theme=github-dark&hide_border=true)
 
-| Explore | Play |
-| --- | --- |
-| 🌐 Interactive Earth | 🧠 GeoQuiz |
-| 🗺️ Countries & cities | 🧩 Flag Puzzle |
-| 📍 Geographic discovery | 🧭 Treasure Hunt |
-| 🌦️ Weather & space | ✈️ Sky Rush 3D |
+## 🚀 Featured Project
 
-## 💻 Tech stack
+**[WorldAtlas](https://worldatlas.uz)** — Interactive 3D Earth, geography encyclopedia and educational games.
 
-<div align="center">
+---
+[![Website](https://img.shields.io/badge/Website-worldatlas.uz-0891b2?style=flat-square)](https://worldatlas.uz)
 
-<img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,threejs,html,css,supabase,postgres,git,github,vercel,vscode&perline=7" alt="Project technology stack"/>
-
-</div>
-
-## 📊 GitHub statistics
-
-<div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=davlatbek-developer&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub public statistics"/>
-<img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=davlatbek-developer&theme=tokyonight&hide_border=true" alt="Contribution streak"/>
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=davlatbek-developer&layout=compact&theme=tokyonight&hide_border=true" alt="Languages in public repositories"/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=davlatbek-developer&theme=tokyo-night&hide_border=true" alt="GitHub contribution activity graph"/>
-
-</div>
-
-> Statistics are provided by external widgets and may exclude private repository activity.
-
-<div align="center">
-
-**Build. Explore. Discover.**
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:071426,100:06b6d4&height=100&section=footer" alt="Footer"/>
-
-</div>
+<sub>Statistics and rank are generated by third-party widgets; private activity may not be included.</sub>
