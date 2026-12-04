@@ -8,11 +8,11 @@ def call(query,variables):
     with urllib.request.urlopen(req) as r: data=json.load(r)
     if data.get("errors"): raise RuntimeError("GitHub GraphQL query failed")
     return data["data"]["user"]
-u=call(q,{"login":"davlatbek-developer","from":start.isoformat(),"to":now.isoformat()})
+u=call(q,{"login":"davlatbek-ubaydullayev","from":start.isoformat(),"to":now.isoformat()})
 c=u["contributionsCollection"]; commits=c["totalCommitContributions"]; reviews=c["totalPullRequestReviewContributions"]; prs=u["pullRequests"]["totalCount"]; issues=u["issues"]["totalCount"]; followers=u["followers"]["totalCount"]
 repos=u["repositories"]; stars=sum(x["stargazerCount"] for x in repos["nodes"])
 while repos["pageInfo"]["hasNextPage"]:
-    repos=call("query($cursor:String!){user(login:\"davlatbek-developer\"){repositories(ownerAffiliations:OWNER,first:100,after:$cursor,privacy:PUBLIC){nodes{stargazerCount} pageInfo{hasNextPage endCursor}}}}",{"cursor":repos["pageInfo"]["endCursor"]})["repositories"]
+    repos=call("query($cursor:String!){user(login:\"davlatbek-ubaydullayev\"){repositories(ownerAffiliations:OWNER,first:100,after:$cursor,privacy:PUBLIC){nodes{stargazerCount} pageInfo{hasNextPage endCursor}}}}",{"cursor":repos["pageInfo"]["endCursor"]})["repositories"]
     stars+=sum(x["stargazerCount"] for x in repos["nodes"])
 e=lambda x:1-2**(-x)
 l=lambda x:x/(1+x)
