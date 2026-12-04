@@ -24,11 +24,11 @@ I'm Davlatbek, a developer from Uzbekistan.
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=davlatbek-developer&show_icons=true&include_all_commits=true&count_private=true&hide_rank=false&theme=radical)
+![GitHub Stats](https://github-readme-stats-fast.vercel.app/api?username=davlatbek-developer&show_icons=true&include_all_commits=true&count_private=true&hide_rank=false&theme=radical)
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=davlatbek-developer&theme=radical)
 
-![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=davlatbek-developer&layout=compact&theme=radical)
+![Most Used Languages](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=davlatbek-developer&layout=compact&theme=radical)
 
 ## 📈 Contribution Activity
 
