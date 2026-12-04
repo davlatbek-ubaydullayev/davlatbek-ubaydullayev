@@ -28,7 +28,7 @@ I'm Davlatbek, a developer from Uzbekistan.
 
 ![GitHub Metrics](./github-metrics.svg)
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=davlatbek-developer&theme=radical)
+![GitHub Streak](https://streak-stats.demolab.com/?user=davlatbek-ubaydullayev&theme=radical)
 
 
 
