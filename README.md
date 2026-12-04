@@ -24,6 +24,8 @@ I'm Davlatbek, a developer from Uzbekistan.
 
 ## 📊 GitHub Stats
 
+![GitHub Rank & Stats](./github-rank.svg)
+
 ![GitHub Metrics](./github-metrics.svg)
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=davlatbek-developer&theme=radical)
@@ -37,4 +39,4 @@ I'm Davlatbek, a developer from Uzbekistan.
 ---
 [![Website](https://img.shields.io/badge/Website-worldatlas.uz-0891b2?style=flat-square)](https://worldatlas.uz)
 
-<sub>Metrics are generated daily by GitHub Actions. Private activity may not be included.</sub>
+<sub>Metrics and unofficial rank are generated daily by GitHub Actions using the Readme Stats rank formula. Private activity may not be included.</sub>
