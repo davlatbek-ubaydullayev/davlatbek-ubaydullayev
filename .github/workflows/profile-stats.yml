@@ -31,3 +31,18 @@ jobs:
           plugin_achievements: yes
           plugin_achievements_threshold: C
           plugin_achievements_display: detailed
+
+      - name: Checkout latest profile
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Generate rank card
+        env:
+          GH_TOKEN: ${{ secrets.METRICS_TOKEN }}
+        run: python3 scripts/profile_rank.py
+      - name: Save rank card
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add github-rank.svg
+          git diff --cached --quiet || (git commit -m "Update GitHub rank card" && git push origin main)
