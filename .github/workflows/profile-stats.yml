@@ -46,3 +46,40 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add github-rank.svg
           git diff --cached --quiet || (git commit -m "Update GitHub rank card" && git push origin main)
+      - name: Sync official GitHub achievements
+        run: |
+          python3 - <<'PY'
+          import urllib.request, re, html
+          from html.parser import HTMLParser
+          class Parser(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.badges = {}
+              def handle_starttag(self, tag, attrs):
+                  a = dict(attrs)
+                  src = a.get("src", "")
+                  alt = a.get("alt", "")
+                  if tag == "img" and "/images/modules/profile/achievements/" in src and alt and src.startswith("https://"):
+                      self.badges[src] = alt
+          req = urllib.request.Request("https://github.com/davlatbek-ubaydullayev?tab=achievements", headers={"User-Agent":"Mozilla/5.0"})
+          p = Parser()
+          p.feed(urllib.request.urlopen(req, timeout=30).read().decode())
+          if not p.badges:
+              raise SystemExit("No verified public badges found; existing README preserved")
+          from pathlib import Path
+          path = Path("README.md")
+          content = path.read_text()
+          start = "<!-- official-achievements:start -->"
+          end = "<!-- official-achievements:end -->"
+          cards = " ".join('<img src="' + html.escape(src, quote=True) + '" alt="' + html.escape(alt, quote=True) + '" title="' + html.escape(alt, quote=True) + '" width="90">' for src, alt in p.badges.items())
+          block = start + "\n\n" + cards + "\n\n" + end
+          if start in content and end in content:
+              content = re.sub(re.escape(start) + r".*?" + re.escape(end), lambda _: block, content, flags=re.S)
+          else:
+              content = content.replace("## 📊 GitHub Stats", block + "\n\n## 📊 GitHub Stats")
+          path.write_text(content)
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || (git commit -m "Sync official GitHub achievements" && git push origin main)
