@@ -22,6 +22,12 @@ I'm Davlatbek, a developer from Uzbekistan.
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
 
+## 🏆 GitHub Achievements & Badges
+
+[![Official GitHub Achievements](https://img.shields.io/badge/GitHub-Official%20Achievements-181717?style=for-the-badge&logo=github)](https://github.com/davlatbek-ubaydullayev?tab=achievements)
+
+View my earned GitHub achievements and badge tiers on the official achievements page.
+
 ## 📊 GitHub Stats
 
 ![GitHub Rank & Stats](./github-rank.svg)
