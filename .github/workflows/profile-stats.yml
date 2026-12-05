@@ -3,7 +3,11 @@ name: GitHub Profile Statistics
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 3 * * *"
+    - cron: "7,37 * * * *"
+
+concurrency:
+  group: profile-statistics
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -33,7 +37,7 @@ jobs:
           plugin_achievements_display: detailed
 
       - name: Checkout latest profile
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           ref: main
       - name: Generate rank card
@@ -47,9 +51,10 @@ jobs:
           git add github-rank.svg
           git diff --cached --quiet || (git commit -m "Update GitHub rank card" && git push origin main)
       - name: Sync official GitHub achievements
+        continue-on-error: true
         run: |
           python3 - <<'PY'
-          import urllib.request, re, html
+          import urllib.request, urllib.parse, re, html
           from html.parser import HTMLParser
           class Parser(HTMLParser):
               def __init__(self):
@@ -57,7 +62,7 @@ jobs:
                   self.badges = {}
               def handle_starttag(self, tag, attrs):
                   a = dict(attrs)
-                  src = a.get("src", "")
+                  src = urllib.parse.urljoin("https://github.com", a.get("src", ""))
                   alt = a.get("alt", "")
                   if tag == "img" and "/images/modules/profile/achievements/" in src and alt and src.startswith("https://"):
                       self.badges[src] = alt
@@ -65,7 +70,8 @@ jobs:
           p = Parser()
           p.feed(urllib.request.urlopen(req, timeout=30).read().decode())
           if not p.badges:
-              raise SystemExit("No verified public badges found; existing README preserved")
+              print("::warning::No verified public badges found; existing README preserved")
+              raise SystemExit(0)
           from pathlib import Path
           path = Path("README.md")
           content = path.read_text()
